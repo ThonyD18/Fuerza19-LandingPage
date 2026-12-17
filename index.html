@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuerza 19 | Entrenamiento de fuerza en San Roque, Los Olivos</title>
+  <meta name="description" content="Fuerza 19: entrenamiento de fuerza, funcional &amp; HIIT, preparación física personalizada y retos de comunidad en San Roque, Los Olivos (Lima). Prueba tu primera clase gratis.">
+  <meta name="theme-color" content="#09090b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Fuerza 19 | Más fuerza. Menos límites.">
+  <meta property="og:description" content="Entrenamiento de fuerza, funcional &amp; HIIT y preparación física personalizada en San Roque, Los Olivos, Lima. Agenda tu clase gratis.">
+
+  <link rel="icon" href="img/Fuerza19_Logo.jpg" type="image/jpeg">
+  <link rel="preload" as="image" href="img/background.png" fetchpriority="high">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Iconos SVG reutilizables ===== -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5c4.2-3.6 7-7.6 7-11.2A7 7 0 1 0 5 10.3c0 3.6 2.8 7.6 7 11.2Z"/><circle cx="12" cy="10.2" r="2.6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5 4.8 13.4h6L10.6 21.5l8.6-11.3h-6.3L13 2.5Z"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.3 4.3L19 7"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.2v5.6M20.5 9.2v5.6M6.5 12h11"/></symbol>
+    <symbol id="i-stopwatch" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.8v3.9l2.6 1.5M9.5 2.5h5M12 2.5V6M18.2 7l1.6-1.6"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1" style="fill:currentColor;stroke:none"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7.5 4h9v5.2a4.5 4.5 0 0 1-9 0V4Z"/><path d="M7.5 6H4.5v1.3a3 3 0 0 0 3 3M16.5 6h3v1.3a3 3 0 0 1-3 3"/><path d="M12 13.7v4.1M8.5 20.5h7M9.8 20.5c0-1.6 1-2.7 2.2-2.7s2.2 1.1 2.2 2.7"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="0.9" style="fill:currentColor;stroke:none"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Navbar ===== -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="Fuerza 19 — Inicio">
+        <img class="brand__logo" src="img/Fuerza19_Logo.jpg" alt="" width="44" height="44" fetchpriority="high">
+        <span class="brand__name" aria-hidden="true">Fuerza <span class="brand__num">19</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul role="list">
+          <li><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#programas">Programas</a></li>
+          <li><a class="nav-link" href="#planes">Planes</a></li>
+          <li><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20quiero%20agendar%20mi%20clase%20gratis.%20%C2%BFMe%20ayudan%20con%20los%20horarios%20disponibles%3F" target="_blank" rel="noopener noreferrer">Agenda tu clase gratis</a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú" data-menu-toggle>
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil (desplegable) -->
+    <div class="mobile-menu" id="mobile-menu" data-menu data-open="false" inert>
+      <nav aria-label="Navegación móvil">
+        <ul class="mobile-menu__list" role="list">
+          <li><a class="mobile-link" href="#inicio">Inicio <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg></a></li>
+          <li><a class="mobile-link" href="#programas">Programas <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg></a></li>
+          <li><a class="mobile-link" href="#planes">Planes <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg></a></li>
+          <li><a class="mobile-link" href="#ubicacion">Ubicación <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg></a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--block" href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20quiero%20agendar%20mi%20clase%20gratis.%20%C2%BFMe%20ayudan%20con%20los%20horarios%20disponibles%3F" target="_blank" rel="noopener noreferrer">Agenda tu clase gratis</a>
+      <p class="mobile-menu__meta">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>
+        <span>Boreal Mz G Lt 28, San Roque, Los Olivos</span>
+      </p>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="img/background.png" alt="Socios entrenando con llantas y barras en el gimnasio Fuerza 19" width="817" height="410" fetchpriority="high">
+      </div>
+
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">San Roque · Los Olivos, Lima</p>
+
+        <h1 class="hero__title" id="hero-title">Más fuerza.<br><span>Menos límites.</span></h1>
+
+        <p class="hero__lead">Entrenamiento de fuerza, preparación física funcional y retos de comunidad en <strong>San Roque, Los Olivos</strong>. Entrena con método, rodeado de gente que te exige y te impulsa a superar tus propios límites.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20quiero%20probar%20mi%20primera%20clase%20gratis.%20%C2%BFMe%20brindan%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer">
+            Prueba 1 clase gratis
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+          </a>
+          <a class="btn btn--glass btn--lg" href="#planes">Ver planes</a>
+        </div>
+
+        <ul class="hero__strip" role="list">
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>Boreal Mz G Lt 28, San Roque</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>Lun–Vie · 6:00 a.m. – 10:00 p.m. - Sab 7:00 a.m. - 2:00 p.m.</li>
+          <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bolt"></use></svg>Grupales e individuales</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Programas ===== -->
+    <section class="section" id="programas" aria-labelledby="programas-title">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow">Programas</p>
+            <h2 class="section-title" id="programas-title">Elige cómo quieres <span class="text-accent">entrenar</span></h2>
+          </div>
+          <p class="section-lead">Cuatro disciplinas y un mismo objetivo: que ganes fuerza, condición y confianza dentro y fuera del gimnasio. Técnica cuidada y progresión clara en cada sesión.</p>
+        </header>
+
+        <ul class="cards cards--programs" role="list">
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num" aria-hidden="true">01</span>
+              <span class="card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-dumbbell"></use></svg></span>
+            </div>
+            <h3 class="card__title">Entrenamiento de Fuerza</h3>
+            <p class="card__text">Sentadilla, peso muerto, press y jalones. Trabajo con cargas progresivas para ganar fuerza real con técnica segura.</p>
+            <ul class="tags" role="list">
+              <li>Barra y mancuernas</li>
+              <li>Fuerza máxima</li>
+            </ul>
+          </li>
+
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num" aria-hidden="true">02</span>
+              <span class="card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-stopwatch"></use></svg></span>
+            </div>
+            <h3 class="card__title">Funcional &amp; HIIT</h3>
+            <p class="card__text">Circuitos de alta intensidad con peso corporal, llantas, trineo y cuerdas. Mejora tu resistencia y acondicionamiento en sesiones dinámicas.</p>
+            <ul class="tags" role="list">
+              <li>Alta intensidad</li>
+              <li>Full body</li>
+            </ul>
+          </li>
+
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num" aria-hidden="true">03</span>
+              <span class="card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-target"></use></svg></span>
+            </div>
+            <h3 class="card__title">Preparación Física Personalizada</h3>
+            <p class="card__text">Diseño 1 a 1 según tu nivel, historial y objetivo. Evaluación inicial, planificación de cargas y seguimiento de tu evolución.</p>
+            <ul class="tags" role="list">
+              <li>1 a 1</li>
+              <li>Seguimiento</li>
+            </ul>
+          </li>
+
+          <li class="card">
+            <div class="card__top">
+              <span class="card__num" aria-hidden="true">04</span>
+              <span class="card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-trophy"></use></svg></span>
+            </div>
+            <h3 class="card__title">Retos de Comunidad</h3>
+            <p class="card__text">Competencias internas por tiempo, carga o precisión. Una forma de medir tu progreso, motivarte con otros socios y celebrar cada logro.</p>
+            <ul class="tags" role="list">
+              <li>Competencias internas</li>
+              <li>Comunidad</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Planes y membresías ===== -->
+    <section class="section section--band" id="planes" aria-labelledby="planes-title">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow">Planes y membresías</p>
+            <h2 class="section-title" id="planes-title">Planes claros, sin letra chica</h2>
+          </div>
+          <p class="section-lead">Elige la modalidad que mejor se acomode a tu ritmo. Si tienes dudas, te ayudamos a elegir el plan ideal según tu objetivo y disponibilidad.</p>
+        </header>
+
+        <ul class="cards cards--plans" role="list">
+          <li class="plan plan--mensual">
+            <h3 class="plan__name">Mensual</h3>
+            <p class="plan__desc">Para empezar con constancia.</p>
+            <p class="plan__price">
+              <span class="plan__currency">S/</span>
+              <span class="plan__amount">100</span>
+              <span class="plan__period">/ mes</span>
+            </p>
+            <p class="plan__note">Renovación mes a mes</p>
+            <ul class="plan__features" role="list">
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Acceso libre al salón de fuerza y zona funcional</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Clases grupales de funcional e HIIT</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Evaluación inicial y orientación para tu rutina</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Participación en retos de comunidad</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20me%20interesa%20el%20Plan%20Mensual%20(S%2F%20160).%20%C2%BFMe%20brindan%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer">Elegir plan mensual</a>
+          </li>
+
+          <li class="plan plan--featured">
+            <span class="plan__badge">Más popular</span>
+            <h3 class="plan__name">Bimestral</h3>
+            <p class="plan__desc">El mejor equilibrio a largo plazo.</p>
+            <p class="plan__price">
+              <span class="plan__currency">S/</span>
+              <span class="plan__amount">180</span>
+              <span class="plan__period">/ 2 meses</span>
+            </p>
+            <p class="plan__note">Equivale a S/ 90 al mes · ahorras S/ 20</p>
+            <ul class="plan__features" role="list">
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Todo lo incluido en el plan mensual</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Plan de entrenamiento alineado a tu objetivo</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Seguimiento de progreso cada 4 semanas</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Prioridad de cupo en retos y competencias internas</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20me%20interesa%20el%20Plan%20Trimestral%20(S%2F%20420).%20%C2%BFMe%20brindan%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer">Quiero el trimestral</a>
+          </li>
+
+          <li class="plan plan--personalizado">
+            <h3 class="plan__name">Personalizado</h3>
+            <p class="plan__desc">Acompañamiento 1 a 1 según tu meta.</p>
+            <p class="plan__price">
+              <span class="plan__currency">S/</span>
+              <span class="plan__amount">550</span>
+              <span class="plan__period">/ mes</span>
+            </p>
+            <p class="plan__note">Cupos limitados por horario</p>
+            <ul class="plan__features" role="list">
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Sesiones 1 a 1 con entrenador</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Planificación individual según nivel y objetivo</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Evaluación física y seguimiento semanal</li>
+              <li><span class="plan__check"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>Horario coordinado según tu disponibilidad</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20me%20interesa%20el%20Plan%20Personalizado%20(S%2F%20550).%20%C2%BFPodemos%20coordinar%20una%20evaluaci%C3%B3n%3F" target="_blank" rel="noopener noreferrer">Coordinar mi plan</a>
+          </li>
+        </ul>
+
+        <p class="pricing-note">Precios referenciales expresados en soles (S/). <a href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20quisiera%20confirmar%20promociones%20vigentes%20y%20horarios%20disponibles." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a> para confirmar matrícula, promociones vigentes y horarios disponibles.</p>
+      </div>
+    </section>
+
+    <!-- ===== Ubicación y contacto ===== -->
+    <section class="section" id="ubicacion" aria-labelledby="ubicacion-title">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow">Ubicación y contacto</p>
+            <h2 class="section-title" id="ubicacion-title">Estamos en San Roque, Los Olivos</h2>
+          </div>
+          <p class="section-lead">Ven a conocernos o escríbenos por WhatsApp para coordinar tu primera clase. Te respondemos en horario de atención.</p>
+        </header>
+
+        <div class="location">
+          <div class="location__info">
+            <ul class="info-list" role="list">
+              <li class="info-item">
+                <span class="info-item__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg></span>
+                <div>
+                  <h3 class="info-item__label">Dirección</h3>
+                  <p class="info-item__value">Boreal Mz G Lt 28, San Roque,<br>Los Olivos, Lima</p>
+                </div>
+              </li>
+              <li class="info-item">
+                <span class="info-item__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg></span>
+                <div>
+                  <h3 class="info-item__label">Horario de atención</h3>
+                  <p class="info-item__value info-item__value--hours">Lunes a viernes: 6:00 a.m. – 10:00 p.m.<br>Sábados: 7:00 a.m. – 2:00 p.m.<br>Domingos: cerrado</p>
+                </div>
+              </li>
+              <li class="info-item">
+                <span class="info-item__icon"><svg class="icon icon--solid" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg></span>
+                <div>
+                  <h3 class="info-item__label">WhatsApp</h3>
+                  <p class="info-item__value"><a href="https://wa.me/51977359514" target="_blank" rel="noopener noreferrer">+51 977 359 514</a></p>
+                </div>
+              </li>
+              <li class="info-item">
+                <span class="info-item__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"></use></svg></span>
+                <div>
+                  <h3 class="info-item__label">Instagram</h3>
+                  <p class="info-item__value"><a href="https://www.instagram.com/fuer.za19/" target="_blank" rel="noopener noreferrer">@fuer.za19</a></p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="location__actions">
+              <a class="btn btn--primary" href="https://wa.me/51977359514?text=Hola%20Fuerza%2019%2C%20quisiera%20hacer%20una%20consulta%20sobre%20sus%20entrenamientos%20y%20horarios." target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon--solid" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+                Escríbenos por WhatsApp
+              </a>
+              <a class="btn btn--ghost" href="https://www.instagram.com/fuer.za19/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"></use></svg>
+                Seguir en Instagram
+              </a>
+            </div>
+            <p class="location__note">Horarios referenciales. Confirma tu turno por WhatsApp antes de venir.</p>
+          </div>
+
+          <div class="location__map">
+            <div class="map-frame">
+              <iframe title="Mapa de ubicación de Fuerza 19: Boreal Mz G Lt 28, San Roque, Los Olivos, Lima" src="https://www.google.com/maps?q=Boreal%20Mz%20G%20Lt%2028%2C%20San%20Roque%2C%20Los%20Olivos%2C%20Lima&amp;hl=es&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              <a class="btn btn--sm btn--glass map-frame__link" href="https://www.google.com/maps/search/?api=1&amp;query=Boreal%20Mz%20G%20Lt%2028%2C%20San%20Roque%2C%20Los%20Olivos%2C%20Lima" target="_blank" rel="noopener noreferrer">
+                Abrir en Google Maps
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand-wrap">
+          <a class="brand" href="#inicio" aria-label="Fuerza 19 — Inicio">
+            <img class="brand__logo" src="img/Fuerza19_Logo.jpg" alt="" width="48" height="48" loading="lazy">
+            <span class="brand__name" aria-hidden="true">Fuerza <span class="brand__num">19</span></span>
+          </a>
+          <p class="footer__tagline">Fuerza que se entrena. Límites que se rompen.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Enlaces rápidos">
+          <ul role="list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#programas">Programas</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__social">
+          <a class="social-link" href="https://www.instagram.com/fuer.za19/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Fuerza 19">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"></use></svg>
+          </a>
+          <a class="social-link" href="https://wa.me/51977359514" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+            <svg class="icon icon--solid" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Fuerza 19. Todos los derechos reservados.</p>
+        <p>San Roque, Los Olivos · Lima, Perú</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
